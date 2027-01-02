@@ -1,5 +1,5 @@
 // update_posts.py 가 생성한 파일 — 직접 수정하지 말 것
-// 마지막 갱신: 2027-01-01 10:46 KST
+// 마지막 갱신: 2027-01-02 10:48 KST
 const POSTS = [
  {
   "type": "youtube",
